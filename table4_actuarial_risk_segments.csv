@@ -1,0 +1,5 @@
+"Group","Count","Mean_INR","Median_INR","SD_INR","IQR_INR","Skewness","Kurtosis"
+"Baseline Low Risk",3276,108283.38,100864.45,56417.83,64008.21,2.454,20.797
+"High Risk (Obese + Tobacco)",655,144280.58,131281.49,88853.88,73544.33,5.604,61.056
+"Moderate Risk (Obese Only)",842,113570.82,106211.07,61328.25,66737.48,3.665,37.42
+"Moderate Risk (Tobacco Only)",2297,134784.74,126302.26,68699.89,77405.33,2.62,24.009

@@ -1,0 +1,3 @@
+"Group","Count","Mean_INR","Median_INR","SD_INR","IQR_INR","Skewness","Kurtosis"
+"Non-User",4118,109364.49,101916,57487.87,64478.7,2.763,25.393
+"Tobacco User",2952,136891.71,127452.11,73738.5,76599.36,3.863,43.343
